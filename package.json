@@ -1,0 +1,43 @@
+{
+  "name": "local-3d-studio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.4.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "file-saver": "^2.0.5",
+    "lamina": "^1.2.2",
+    "leva": "^0.10.1",
+    "r3f-perf": "^7.2.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "simplex-noise": "^4.0.3",
+    "three": "^0.181.2",
+    "troika-three-text": "^0.52.4",
+    "uuid": "^13.0.0",
+    "webm-writer": "^1.0.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.1.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "npm:rolldown-vite@7.2.2"
+  },
+  "overrides": {
+    "vite": "npm:rolldown-vite@7.2.2"
+  }
+}
